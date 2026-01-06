@@ -1,0 +1,27 @@
+.p-field {
+    margin-bottom: 0.5rem; /* Reduce el margen inferior */
+}
+
+.p-dialog-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 1rem;
+}
+
+.p-field-checkbox {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0.5rem; /* Reduce el margen inferior */
+}
+
+.p-field-checkbox label {
+    margin-left: 0.5rem;
+}
+
+.p-field.p-grid .p-col-12.p-md-4 {
+    padding: 0.5rem;
+}
+
+.clickable-row {
+    cursor: pointer;
+}

@@ -1,0 +1,14 @@
+<h2>CCP</h2>
+<p-accordion [activeIndex]="0">
+  <p-accordionTab header="TODOS">
+    <p-panel header="Primer Trimestre">
+      <div *ngFor="let doc of documents" class="document-container">
+        <div title="Descargar documento" class="document-item" (click)="downloadDocument(doc.id, doc.name, doc.course)">
+          <span class="document-title">{{ doc.title }}</span>
+          <span class="document-name">{{ doc.name }}</span>
+          <i class="pi pi-download download-icon"></i>
+        </div>
+      </div>
+    </p-panel>
+  </p-accordionTab>
+</p-accordion>

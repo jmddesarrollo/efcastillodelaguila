@@ -1,0 +1,24 @@
+<!-- Menu -->
+<div class="p-grid">
+    <div class="p-col-2" id="btn-pral">
+        <button type="button" pButton icon="pi pi-bars" label="{{project}} {{version}}" (click)="menu.toggle($event)"></button>
+        <p-menu #menu [popup]="true" [model]="items" id="hss-menu"></p-menu>
+    </div>
+    <div class="p-col-8">
+        <div class="toolbar" role="banner">
+            <h3 class="p-text-center w3-text-blue">{{title}}</h3>
+        </div>
+    </div>
+    <div class="p-col-2">
+        <span class="w3-badge w3-right w3-margin-top w3-blue w3-margin-right" *ngIf="wrPermission === 'R'" title="Permiso de lectura">{{wrPermission}}</span>
+        <span class="w3-badge w3-right w3-margin-top w3-blue w3-margin-right" *ngIf="wrPermission === 'W'" title="Permiso de lectura y escritura">{{wrPermission}}</span>
+    </div>
+</div>
+
+<div class="w3-panel">
+    <router-outlet></router-outlet>
+</div>
+
+<!-- Mensajes superpuestos -->
+<p-toast></p-toast>
+<!---->

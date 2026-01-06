@@ -1,0 +1,48 @@
+/* Contenedor de cada documento */
+.document-container {
+    margin: 10px 0;
+  }
+  
+  /* Estilo del elemento del documento */
+  .document-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #f5f5f5;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+  }
+  
+  /* Efecto al pasar el cursor */
+  .document-item:hover {
+    background-color: #e6e6e6;
+    transform: scale(1.02);
+  }
+  
+  /* Estilo del título y nombre del documento */
+  .document-title {
+    font-weight: bold;
+    color: #333;
+    flex: 1;
+  }
+  
+  .document-name {
+    color: #666;
+    margin-left: 10px;
+  }
+  
+  /* Ícono de descarga */
+  .download-icon {
+    color: #007bff;
+    font-size: 1.2em;
+    margin-left: 10px;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+  }
+  
+  /* Mostrar ícono al posicionar el ratón */
+  .document-item:hover .download-icon {
+    opacity: 1;
+  }

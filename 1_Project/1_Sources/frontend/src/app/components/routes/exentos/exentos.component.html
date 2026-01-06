@@ -1,0 +1,198 @@
+<h2>EXENTOS</h2>
+<p-accordion [activeIndex]="0">
+  <p-accordionTab header="1º ESO">
+    <p-panel header="Primer Trimestre">
+      <div *ngFor="let doc of documents | filterByCursoAndTrimestre:'1ESO':'1TRI'" class="document-container">
+        <div title="Descargar documento" class="document-item" (click)="downloadDocument(doc.id, doc.name, doc.course)">
+          <span class="document-title">{{ doc.title }}</span>
+          <span class="document-name">{{ doc.name }}</span>
+          <i class="pi pi-download download-icon"></i>
+        </div>
+      </div>
+    </p-panel>
+    <p-panel header="Segundo Trimestre">
+      <div *ngFor="let doc of documents | filterByCursoAndTrimestre:'1ESO':'2TRI'" class="document-container">
+        <div title="Descargar documento" class="document-item" (click)="downloadDocument(doc.id, doc.name, doc.course)">
+          <span class="document-title">{{ doc.title }}</span>
+          <span class="document-name">{{ doc.name }}</span>
+          <i class="pi pi-download download-icon"></i>
+        </div>
+      </div>
+    </p-panel>
+    <p-panel header="Tercer Trimestre">
+      <div *ngFor="let doc of documents | filterByCursoAndTrimestre:'1ESO':'3TRI'" class="document-container">
+        <div title="Descargar documento" class="document-item" (click)="downloadDocument(doc.id, doc.name, doc.course)">
+          <span class="document-title">{{ doc.title }}</span>
+          <span class="document-name">{{ doc.name }}</span>
+          <i class="pi pi-download download-icon"></i>
+        </div>
+      </div>
+    </p-panel>
+    <p-panel header="Septiembre">
+      <div *ngFor="let doc of documents | filterByCursoAndTrimestre:'1ESO':'SEP'" class="document-container">
+        <div title="Descargar documento" class="document-item" (click)="downloadDocument(doc.id, doc.name, doc.course)">
+          <span class="document-title">{{ doc.title }}</span>
+          <span class="document-name">{{ doc.name }}</span>
+          <i class="pi pi-download download-icon"></i>
+        </div>
+      </div>
+    </p-panel>
+  </p-accordionTab>
+
+  <p-accordionTab header="2º ESO">
+    <p-panel header="Primer Trimestre">
+      <div *ngFor="let doc of documents | filterByCursoAndTrimestre:'2ESO':'1TRI'" class="document-container">
+        <div title="Descargar documento" class="document-item" (click)="downloadDocument(doc.id, doc.name, doc.course)">
+          <span class="document-title">{{ doc.title }}</span>
+          <span class="document-name">{{ doc.name }}</span>
+          <i class="pi pi-download download-icon"></i>
+        </div>
+      </div>
+    </p-panel>
+    <p-panel header="Segundo Trimestre">
+      <div *ngFor="let doc of documents | filterByCursoAndTrimestre:'2ESO':'2TRI'" class="document-container">
+        <div title="Descargar documento" class="document-item" (click)="downloadDocument(doc.id, doc.name, doc.course)">
+          <span class="document-title">{{ doc.title }}</span>
+          <span class="document-name">{{ doc.name }}</span>
+          <i class="pi pi-download download-icon"></i>
+        </div>
+      </div>
+    </p-panel>
+    <p-panel header="Tercer Trimestre">
+      <div *ngFor="let doc of documents | filterByCursoAndTrimestre:'2ESO':'3TRI'" class="document-container">
+        <div title="Descargar documento" class="document-item" (click)="downloadDocument(doc.id, doc.name, doc.course)">
+          <span class="document-title">{{ doc.title }}</span>
+          <span class="document-name">{{ doc.name }}</span>
+          <i class="pi pi-download download-icon"></i>
+        </div>
+      </div>
+    </p-panel>
+    <p-panel header="Septiembre">
+      <div *ngFor="let doc of documents | filterByCursoAndTrimestre:'2ESO':'SEP'" class="document-container">
+        <div title="Descargar documento" class="document-item" (click)="downloadDocument(doc.id, doc.name, doc.course)">
+          <span class="document-title">{{ doc.title }}</span>
+          <span class="document-name">{{ doc.name }}</span>
+          <i class="pi pi-download download-icon"></i>
+        </div>
+      </div>
+    </p-panel>
+  </p-accordionTab>
+
+  <p-accordionTab header="3º ESO">
+    <p-panel header="Primer Trimestre">
+      <div *ngFor="let doc of documents | filterByCursoAndTrimestre:'3ESO':'1TRI'" class="document-container">
+        <div title="Descargar documento" class="document-item" (click)="downloadDocument(doc.id, doc.name, doc.course)">
+          <span class="document-title">{{ doc.title }}</span>
+          <span class="document-name">{{ doc.name }}</span>
+          <i class="pi pi-download download-icon"></i>
+        </div>
+      </div>
+    </p-panel>
+    <p-panel header="Segundo Trimestre">
+      <div *ngFor="let doc of documents | filterByCursoAndTrimestre:'3ESO':'2TRI'" class="document-container">
+        <div title="Descargar documento" class="document-item" (click)="downloadDocument(doc.id, doc.name, doc.course)">
+          <span class="document-title">{{ doc.title }}</span>
+          <span class="document-name">{{ doc.name }}</span>
+          <i class="pi pi-download download-icon"></i>
+        </div>
+      </div>
+    </p-panel>
+    <p-panel header="Tercer Trimestre">
+      <div *ngFor="let doc of documents | filterByCursoAndTrimestre:'3ESO':'3TRI'" class="document-container">
+        <div title="Descargar documento" class="document-item" (click)="downloadDocument(doc.id, doc.name, doc.course)">
+          <span class="document-title">{{ doc.title }}</span>
+          <span class="document-name">{{ doc.name }}</span>
+          <i class="pi pi-download download-icon"></i>
+        </div>
+      </div>
+    </p-panel>
+    <p-panel header="Septiembre">
+      <div *ngFor="let doc of documents | filterByCursoAndTrimestre:'3ESO':'SEP'" class="document-container">
+        <div title="Descargar documento" class="document-item" (click)="downloadDocument(doc.id, doc.name, doc.course)">
+          <span class="document-title">{{ doc.title }}</span>
+          <span class="document-name">{{ doc.name }}</span>
+          <i class="pi pi-download download-icon"></i>
+        </div>
+      </div>
+    </p-panel>
+  </p-accordionTab>
+
+  <p-accordionTab header="4º ESO">
+    <p-panel header="Primer Trimestre">
+      <div *ngFor="let doc of documents | filterByCursoAndTrimestre:'4ESO':'1TRI'" class="document-container">
+        <div title="Descargar documento" class="document-item" (click)="downloadDocument(doc.id, doc.name, doc.course)">
+          <span class="document-title">{{ doc.title }}</span>
+          <span class="document-name">{{ doc.name }}</span>
+          <i class="pi pi-download download-icon"></i>
+        </div>
+      </div>
+    </p-panel>
+    <p-panel header="Segundo Trimestre">
+      <div *ngFor="let doc of documents | filterByCursoAndTrimestre:'4ESO':'2TRI'" class="document-container">
+        <div title="Descargar documento" class="document-item" (click)="downloadDocument(doc.id, doc.name, doc.course)">
+          <span class="document-title">{{ doc.title }}</span>
+          <span class="document-name">{{ doc.name }}</span>
+          <i class="pi pi-download download-icon"></i>
+        </div>
+      </div>
+    </p-panel>
+    <p-panel header="Tercer Trimestre">
+      <div *ngFor="let doc of documents | filterByCursoAndTrimestre:'4ESO':'3TRI'" class="document-container">
+        <div title="Descargar documento" class="document-item" (click)="downloadDocument(doc.id, doc.name, doc.course)">
+          <span class="document-title">{{ doc.title }}</span>
+          <span class="document-name">{{ doc.name }}</span>
+          <i class="pi pi-download download-icon"></i>
+        </div>
+      </div>
+    </p-panel>
+    <p-panel header="Septiembre">
+      <div *ngFor="let doc of documents | filterByCursoAndTrimestre:'4ESO':'SEP'" class="document-container">
+        <div title="Descargar documento" class="document-item" (click)="downloadDocument(doc.id, doc.name, doc.course)">
+          <span class="document-title">{{ doc.title }}</span>
+          <span class="document-name">{{ doc.name }}</span>
+          <i class="pi pi-download download-icon"></i>
+        </div>
+      </div>
+    </p-panel>
+  </p-accordionTab>
+
+  <p-accordionTab header="1º BACHILLERATO">
+    <p-panel header="Primer Trimestre">
+      <div *ngFor="let doc of documents | filterByCursoAndTrimestre:'1BACH':'1TRI'" class="document-container">
+        <div title="Descargar documento" class="document-item" (click)="downloadDocument(doc.id, doc.name, doc.course)">
+          <span class="document-title">{{ doc.title }}</span>
+          <span class="document-name">{{ doc.name }}</span>
+          <i class="pi pi-download download-icon"></i>
+        </div>
+      </div>
+    </p-panel>
+    <p-panel header="Segundo Trimestre">
+      <div *ngFor="let doc of documents | filterByCursoAndTrimestre:'1BACH':'2TRI'" class="document-container">
+        <div title="Descargar documento" class="document-item" (click)="downloadDocument(doc.id, doc.name, doc.course)">
+          <span class="document-title">{{ doc.title }}</span>
+          <span class="document-name">{{ doc.name }}</span>
+          <i class="pi pi-download download-icon"></i>
+        </div>
+      </div>
+    </p-panel>
+    <p-panel header="Tercer Trimestre">
+      <div *ngFor="let doc of documents | filterByCursoAndTrimestre:'1BACH':'3TRI'" class="document-container">
+        <div title="Descargar documento" class="document-item" (click)="downloadDocument(doc.id, doc.name, doc.course)">
+          <span class="document-title">{{ doc.title }}</span>
+          <span class="document-name">{{ doc.name }}</span>
+          <i class="pi pi-download download-icon"></i>
+        </div>
+      </div>
+    </p-panel>
+    <p-panel header="Septiembre">
+      <div *ngFor="let doc of documents | filterByCursoAndTrimestre:'1BACH':'SEP'" class="document-container">
+        <div title="Descargar documento" class="document-item" (click)="downloadDocument(doc.id, doc.name, doc.course)">
+          <span class="document-title">{{ doc.title }}</span>
+          <span class="document-name">{{ doc.name }}</span>
+          <i class="pi pi-download download-icon"></i>
+        </div>
+      </div>
+    </p-panel>
+  </p-accordionTab>
+
+</p-accordion>
